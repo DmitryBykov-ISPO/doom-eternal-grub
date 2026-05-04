@@ -1,0 +1,23 @@
+# Original full-resolution downloads (we ship resized JPEGs only)
+/originals/
+
+# Top-level backgrounds working dir (resized files live in <theme>/backgrounds/)
+/backgrounds/
+
+# Windows-only build helpers
+/tools/make-icons.ps1
+/tools/_resize.ps1
+/tools/fetch-*.ps1
+/tools/process-wallpapers.ps1
+/tools/tint-icons.ps1
+/tools/download*.ps1
+/tools/process_images.py
+
+# ID listings used during downloads
+_ids.txt
+wallpaper_ids.txt
+
+# OS junk
+.DS_Store
+Thumbs.db
+*.swp

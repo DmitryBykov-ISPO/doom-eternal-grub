@@ -1,0 +1,10 @@
+[Unit]
+Description=Rotate DOOM Eternal GRUB background (next boot)
+After=local-fs.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/doometernal-rotate.sh
+
+[Install]
+WantedBy=multi-user.target
